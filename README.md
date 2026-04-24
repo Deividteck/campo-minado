@@ -1,50 +1,106 @@
-# Welcome to your Expo app 👋
+# 💣 Campo Minado
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Um jogo clássico de lógica inspirado no **Minesweeper**, onde o objetivo é revelar todas as células seguras sem ativar nenhuma bomba.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎮 Demonstração
 
-   ```bash
-   npm install
-   ```
+*(adicione aqui um GIF ou print do jogo rodando)*
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🧠 Sobre o jogo
 
-In the output, you'll find options to open the app in a
+O **Campo Minado** é um jogo de raciocínio onde cada célula revela pistas sobre a quantidade de minas ao redor.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* Clique em uma célula para revelar
+* Números indicam quantas bombas existem nas células vizinhas
+* Evite clicar em uma bomba 💥
+* Marque possíveis minas com bandeiras 🚩
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🚀 Funcionalidades
 
-When you're ready, run:
+* 🟩 Geração dinâmica do tabuleiro
+* 💣 Distribuição aleatória de minas
+* 🔢 Indicação numérica de bombas ao redor
+* 🚩 Sistema de marcação de minas
+* 🎯 Detecção de vitória e derrota
+* 🔄 Reinício do jogo
 
-```bash
-npm run reset-project
+---
+
+## 🛠️ Tecnologias utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+
+---
+
+## 📁 Estrutura do Projeto
+
+```id="k0f9jw"
+campo-minado/
+├── index.html
+├── style.css
+├── script.js
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ▶️ Como executar
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Clone o repositório:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```id="y2j4nv"
+git clone https://github.com/Deividteck/campo-minado.git
+```
 
-## Join the community
+2. Acesse a pasta:
 
-Join our community of developers creating universal apps.
+```id="y6ht0m"
+cd campo-minado
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+3. Abra o arquivo:
+
+```id="g2i7pt"
+index.html
+```
+
+👉 Ou simplesmente dê dois cliques no arquivo
+
+---
+
+## 🎯 Regras do jogo
+
+* Não clique nas minas 💣
+* Use os números como pista
+* Marque suspeitas com bandeiras 🚩
+* Revele todas as casas seguras para vencer
+
+---
+
+## 💡 Melhorias futuras
+
+* 🎨 Interface mais moderna
+* 📱 Responsividade para mobile
+* ⏱️ Cronômetro de tempo
+* 🏆 Sistema de pontuação
+* 🔊 Efeitos sonoros
+* 🌙 Modo escuro
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Deivid**
+
+---
+
+## 📄 Licença
+
+Este projeto é livre para fins de estudo e prática.
